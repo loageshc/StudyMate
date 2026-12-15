@@ -1,0 +1,187 @@
+:root{--bg:#0B1D3F;--surface:#FFFFFF;--ink:#1E1633;--mute:#6B6485;--accent:#A2399A;--accent-ink:#FFFFFF;--warm:#F58634;--line:#E6E1EC;--chip:#F4F0F8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.01em}
+nav a{color:var(--mute);text-decoration:none;margin-left:20px;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 40px}
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px;max-width:720px}
+.hero p{font-size:19px;color:var(--mute);max-width:560px;margin:0 0 28px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:12px 22px;font:600 16px "Nunito",system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);padding:8px 14px;font-size:14px}
+.btn.ghost[disabled]{color:var(--mute);cursor:default}
+section{padding:44px 0}
+h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.015em;margin:0 0 24px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.step{width:34px;height:34px;border-radius:50%;background:var(--warm);color:#17202F;font-weight:800;display:grid;place-items:center;margin-bottom:12px}
+.panel{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:760px){.panel{grid-template-columns:1fr}nav a{margin-left:12px}}
+label.l{display:block;font-weight:600;font-size:14px;margin:14px 0 8px}
+label.l:first-child{margin-top:0}
+select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px "Nunito",system-ui,sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 13px;font:14px "Nunito",system-ui,sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.form .btn{width:100%;margin-top:20px}
+.results{display:grid;gap:12px}
+.empty{color:var(--mute);padding:28px;border:1px dashed var(--line);border-radius:16px;text-align:center}
+.match{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.av{flex:none;width:46px;height:46px;border-radius:50%;background:var(--warm);color:#17202F;font-weight:800;display:grid;place-items:center;font-size:18px}
+.mi{flex:1;min-width:0}
+.mi b{display:block}
+.mi small{color:var(--mute);display:block;font-size:13px}
+.tags{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px}
+.tag{background:var(--chip);border-radius:6px;padding:2px 8px;font-size:12px;color:var(--mute)}
+.score{flex:none;text-align:center;font-weight:800;font-size:22px;color:var(--accent)}
+.score small{display:block;font-size:11px;font-weight:600;color:var(--mute)}
+.bar{height:5px;border-radius:3px;background:var(--chip);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0;color:var(--mute);font-size:14px}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:var(--accent-ink);font-size:14px;font-weight:800;margin-right:6px;vertical-align:middle}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.himg{width:100%;height:auto;aspect-ratio:780/491;object-fit:cover;border-radius:18px;display:block}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:210px;object-fit:cover;border-radius:16px;display:block}
+.gallery figcaption{color:var(--mute);font-size:14px;margin-top:8px}
+@media (max-width:760px){.hero-grid{grid-template-columns:1fr}.himg{max-width:100%}}
+.logoimg{width:48px;height:48px;border-radius:50%;vertical-align:middle;margin-right:8px;background:#fff}
+.logoimg.ft{width:64px;height:64px;margin:0 0 10px}
+
+input.txt{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px "Nunito",system-ui,sans-serif}
+.btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.note{color:var(--mute);font-size:14px;margin:10px 0 0}
+.lead{color:var(--mute);max-width:640px;margin:-10px 0 20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:16px}
+.stat{text-align:center;padding:16px}
+.stat b{display:block;font-size:30px;color:var(--accent)}
+.stat small{color:var(--mute)}
+.mbar{display:flex;gap:12px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
+.mbar select{width:auto;min-width:140px}
+.req{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;flex-wrap:wrap;margin-bottom:10px}
+.badge{padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;background:#FCEBC2;color:#6B4600}
+.badge.approved{background:#D6F1DD;color:#14532D}
+.badge.rejected{background:#F8D7D7;color:#7F1D1D}
+
+/* Brand colours: Rathinam purple with orange highlights */
+.hero{padding:48px 40px;margin-top:8px;border-radius:28px;background:linear-gradient(135deg,#4C1D95,#9D2DB5 55%,#C2410C);color:#fff}
+.hero h1{color:#fff}
+.hero p{color:rgba(255,255,255,.9)}
+.hero .btn{background:#fff;color:#4C1D95}
+.himg{box-shadow:0 12px 32px rgba(0,0,0,.3)}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--warm);margin-top:10px}
+.card{box-shadow:0 6px 20px rgba(76,29,149,.08)}
+#features .card{border-top:4px solid var(--warm)}
+.av,.step{background:var(--warm);color:#2A1240}
+.bar i{background:linear-gradient(90deg,var(--accent),var(--warm))}
+footer{border-top:3px solid var(--accent)}
+@media (max-width:760px){.hero{padding:28px 20px}}
+
+/* Colours taken from the Rathinam logo: orange, blue, green and magenta */
+:root{--blue:#0B9BD8;--green:#A6C23B}
+.stripe{height:6px;background:linear-gradient(90deg,#F58634 0 25%,#0B9BD8 25% 50%,#A6C23B 50% 75%,#A2399A 75%)}
+.hero{background:linear-gradient(135deg,#6E1F69,#A2399A 55%,#0A6F9A)}
+.hero .btn{color:#6E1F69}
+.card{box-shadow:0 6px 20px rgba(162,57,154,.09)}
+#features .card:nth-child(1){border-top-color:#F58634}
+#features .card:nth-child(2){border-top-color:#0B9BD8}
+#features .card:nth-child(3){border-top-color:#A6C23B}
+#features .card:nth-child(4){border-top-color:#A2399A}
+.cols .card:nth-child(2) .step{background:var(--blue);color:#12202C}
+.cols .card:nth-child(3) .step{background:var(--green);color:#1F2A08}
+.match:nth-child(4n+1) .av{background:#F58634;color:#2A1240}
+.match:nth-child(4n+2) .av{background:#0B9BD8;color:#12202C}
+.match:nth-child(4n+3) .av{background:#A6C23B;color:#1F2A08}
+.match:nth-child(4n) .av{background:#A2399A;color:#fff}
+.logoimg{width:auto;height:52px;border-radius:10px;padding:4px;background:#fff;vertical-align:middle}
+.logoimg.ft{width:auto;height:72px;margin:0 0 10px}
+
+:root{color-scheme:light}
+
+/* Coloured boxes using the logo colours */
+#how,#find,#features{padding:40px;border-radius:28px;margin:20px 0}
+#how{background:#F58634}
+#find{background:#0B9BD8}
+#features{background:#A6C23B}
+#how h2::after,#find h2::after,#features h2::after{background:#fff}
+#find .empty{background:#fff;border-style:solid;color:var(--mute)}
+@media (max-width:760px){#how,#find,#features{padding:24px 18px}}
+
+/* Extra polish */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+nav a{padding:6px 12px;border-radius:999px;transition:background .2s,color .2s}
+nav a:hover{background:var(--chip);color:var(--accent)}
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;border:38px solid rgba(245,134,52,.35);right:-80px;top:-100px}
+.hero::after{content:"";position:absolute;width:200px;height:200px;border-radius:50%;border:30px solid rgba(11,155,216,.3);left:-60px;bottom:-90px}
+.hero-grid{position:relative;z-index:1}
+.hero h1{font-weight:800}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.pills span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:5px 14px;font-size:14px;font-weight:600}
+h2{font-weight:800}
+#how,#find,#features{box-shadow:0 14px 30px rgba(30,22,51,.1)}
+.card,.match{transition:transform .25s,box-shadow .25s,opacity .5s}
+.card:hover,.match:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(162,57,154,.18)}
+.btn{transition:transform .2s,box-shadow .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.2);filter:brightness(1.06)}
+.btn.ghost:hover:not([disabled]){background:var(--chip)}
+.chip{transition:background .2s,transform .15s}
+.chip:hover{transform:scale(1.05)}
+select:focus,input:focus,.chip:focus-visible,.btn:focus-visible{outline:3px solid rgba(162,57,154,.4);outline-offset:2px}
+.ico{width:46px;height:46px;border-radius:14px;background:var(--chip);display:grid;place-items:center;font-size:24px;margin-bottom:12px}
+.tag.best{background:#F58634;color:#2A1240;font-weight:700}
+.score{font-size:24px}
+footer{border-top:0;position:relative;text-align:center;padding-top:34px}
+footer::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;border-radius:3px;background:linear-gradient(90deg,#F58634 0 25%,#0B9BD8 25% 50%,#A6C23B 50% 75%,#A2399A 75%)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+.card:hover,.match:hover{transform:translateY(-4px)}
+.reveal.in:hover{transform:translateY(-4px)}
+
+/* Fonts: Outfit for headings and buttons, Nunito for text */
+h1,h2,h3,.logo,.btn,.score,.step,.stat b,.pills span,.num{font-family:"Outfit","Nunito",system-ui,sans-serif}
+/* Touch effects */
+*{-webkit-tap-highlight-color:transparent}
+.btn,.chip{position:relative;overflow:hidden}
+.ripple{position:absolute;border-radius:50%;background:currentColor;opacity:.3;transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(2.6);opacity:0}}
+.btn:active:not([disabled]),.chip:active{transform:scale(.95)}
+.card:active,.match:active{transform:scale(.99)}
+.chip[aria-pressed="true"]{animation:pop .28s}
+@keyframes pop{50%{transform:scale(1.14)}}
+.pop-in{animation:slideUp .45s ease-out backwards}
+@keyframes slideUp{from{opacity:0;transform:translateY(16px)}}
+.conf{position:fixed;width:8px;height:12px;border-radius:2px;pointer-events:none;z-index:70;animation:conf .95s ease-out forwards}
+@keyframes conf{to{transform:translate(var(--dx),var(--dy)) rotate(540deg);opacity:0}}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#F58634,#0B9BD8,#A6C23B,#A2399A);z-index:60}
+.himg.reveal{transition:opacity .5s,transform .12s ease-out}
+.himg.reveal.in{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+
+input.txt.invalid{border-color:#C2410C;outline:3px solid rgba(194,65,12,.25)}
+.chips.need{outline:2px dashed #C2410C;outline-offset:6px;border-radius:12px}
+
+/* Four photos in one row, coloured headings in Find your matches */
+.gallery{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+#find h2{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.18)}
+#find label.l{color:var(--accent);font-weight:700}
+#find .form{border-top:5px solid #F58634}
+
+/* Navy blue page background: light text outside the boxes, dark text inside cards */
+html{background:#0B1D3F}
+body{color:#EAF0FF}
+header{background:rgba(11,29,63,.92)}
+nav a{color:#C9D6F2}
+nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+.logo span{color:#B8C7E8!important}
+.card,.match{color:var(--ink)}
+select,input.txt{background:#fff}
+#how h2,#features h2{color:#1E1633}
+.gallery figcaption{color:#B8C7E8}
+footer{color:#B8C7E8}

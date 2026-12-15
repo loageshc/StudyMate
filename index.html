@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StudyMate · Rathinam Technical Campus</title>
+<meta name="claude:search" content="StudyMate, a study partner matching website for Rathinam Technical Campus. Students pick a department, free time slots and a study style, then see ranked partner suggestions with match scores and can send connect requests. Includes a how-it-works section and feature overview. Similar to a study buddy finder or peer learning platform.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stripe"></div>
+<div class="wrap">
+<header>
+  <div class="logo"><img class="logoimg" src="images/logo.webp" alt="Rathinam Technical Campus logo"> StudyMate <span style="font-weight:500;color:var(--mute);font-size:14px">· Rathinam Technical Campus</span></div>
+  <nav><a href="#how">How it works</a><a href="#find">Find partners</a><a href="#features">Features</a></nav>
+</header>
+
+<div class="hero"><div class="hero-grid"><div>
+  <h1>Find the right study partners at Rathinam Technical Campus.</h1>
+  <p>Match with classmates from AIML, AI&amp;DS, ECE, EEE, CSE, IT and Cyber by free time and study style. Connect in one tap and stay on track together.</p>
+  <a class="btn" href="#find">Find my matches</a>
+  <div class="pills"><span>7 departments</span><span>All 4 years</span><span>35 subjects</span></div>
+</div><img class="himg" src="images/campus-main.jpg" alt="Campus building with a glass facade and basketball court at dusk"></div></div>
+
+<section id="how">
+  <h2>How it works</h2>
+  <div class="cols">
+    <div class="card"><div class="step">1</div><h3>Set up your profile</h3><p>Pick your department, year, subject and free time slots.</p></div>
+    <div class="card"><div class="step">2</div><h3>Get matched</h3><p>We rank classmates by shared department, overlapping time and study style.</p></div>
+    <div class="card"><div class="step">3</div><h3>Study together</h3><p>Submit your details to the department and connect with your matches.</p></div>
+  </div>
+</section>
+
+<section id="find">
+  <h2>Find your matches</h2>
+  <div class="panel">
+    <div class="card form">
+      <label class="l" for="dept">Department</label>
+      <select id="dept"></select>
+      <label class="l" for="year">Year</label>
+      <select id="year"></select>
+      <label class="l" for="subject">Subject</label>
+      <select id="subject"></select>
+      <label class="l">When are you free? (pick at least one)</label>
+      <div class="chips" id="slots"></div>
+      <label class="l">Study style</label>
+      <div class="chips" id="styles"></div>
+      <label class="l" for="sname">Your name (required)</label>
+      <input id="sname" class="txt" type="text" placeholder="e.g. Aditi S." autocomplete="off">
+      <label class="l" for="sreg">Register number (optional)</label>
+      <input id="sreg" class="txt" type="text" placeholder="e.g. 2024CS001" autocomplete="off">
+      <button class="btn" id="go" type="button">Find matches</button>
+      <button class="btn alt" id="submitDept" type="button">Submit to department</button>
+      <p class="note" id="msg" role="status"></p>
+    </div>
+    <div class="results" id="results"><div class="empty">Choose your department, year, subject and free slots, then tap Find matches.</div></div>
+  </div>
+</section>
+
+<section id="features">
+  <h2>Why students use it</h2>
+  <div class="cols">
+    <div class="card"><div class="ico">🏫</div><h3>Department-wise subjects</h3><p>AIML, AI&amp;DS, ECE, EEE, CSE, IT and Cyber, each with its own subjects.</p></div>
+    <div class="card"><div class="ico">🎯</div><h3>Match score</h3><p>Free time, study style and year decide your match percentage.</p></div>
+    <div class="card"><div class="ico">🤝</div><h3>Connect in one tap</h3><p>Send a request to any matched student straight from the results.</p></div>
+    <div class="card"><div class="ico">📨</div><h3>Submit to department</h3><p>Send your study request to your department with one click.</p></div>
+  </div>
+</section>
+
+<section id="campus">
+  <h2>Our campus</h2>
+  <div class="gallery">
+    <figure><img src="images/computer-lab.jpg" alt="Computer lab with colorful workstations"><figcaption>Computer lab</figcaption></figure>
+    <figure><img src="images/classroom.jpg" alt="Classroom with red desks, white benches and a green board"><figcaption>Classroom</figcaption></figure>
+    <figure><img src="images/campus-building.jpg" alt="Glass-fronted college building with trees in front"><figcaption>Campus building</figcaption></figure>
+    <figure><img src="images/courtyard.jpg" alt="Aerial view of a college building and courtyard"><figcaption>Courtyard and sports area</figcaption></figure>
+  </div>
+</section>
+
+<footer><img class="logoimg ft" src="images/logo.webp" alt="Rathinam Technical Campus logo"><br>StudyMate · Rathinam Technical Campus. This is a prototype and the students shown above are sample data.</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
